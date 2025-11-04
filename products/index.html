@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products — Filter & Sort</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="controls">
+      <div class="left">
+        <input id="search" placeholder="Search by name or category">
+      </div>
+      <div class="right">
+        <select id="sort">
+          <option value="default">Default</option>
+          <option value="price-asc">Price ↑</option>
+          <option value="price-desc">Price ↓</option>
+          <option value="rating-desc">Rating ↓</option>
+        </select>
+      </div>
+    </header>
+
+    <aside class="filters">
+      <h4>Categories</h4>
+      <div id="cats" class="chips"></div>
+
+      <h4>Max price: <span id="priceVal"></span></h4>
+      <input id="priceRange" type="range" min="0" max="100" value="100">
+    </aside>
+
+    <main id="grid" class="grid"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
